@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0ab15679-9792-42a0-97ae-b5b6454ace80" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+        <option value="TypeScript File" />
+        <option value="TypeScript JSX File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1740197156" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="master" />
+                    <option name="lastUsedInstant" value="1740197155" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="PhpDebugGeneral" listening_started="true" />
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/opt/homebrew/Cellar/php/8.2.12_1/bin/php" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="2sZoXNUycV5S5wTWIwl6E59eq4m" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.laravel-idea.search-composer-json&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/lukmanharun/HaloBumilApps/assets/images&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/lukmanharun/HaloBumilApps/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/assets/images" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/clinic-branch/patient" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/patient-quota" />
+      <recent name="$PROJECT_DIR$/components" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/patient" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/(tabs)/clinic-branch/[id]" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/patient/[id]" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/patient" />
+      <recent name="$PROJECT_DIR$/app/(tabs)/patient/_id" />
+      <recent name="$PROJECT_DIR$/app/(tabs)" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-91d5c284f522-JavaScript-PS-241.15989.102" />
+        <option value="bundled-php-predefined-ba97393d7c68-c76157a7178b-com.jetbrains.php.sharedIndexes-PS-241.15989.102" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0ab15679-9792-42a0-97ae-b5b6454ace80" name="Changes" comment="" />
+      <created>1738672499189</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1738672499189</updated>
+      <workItem from="1738672500496" duration="4281000" />
+      <workItem from="1738935002838" duration="16289000" />
+      <workItem from="1738988479557" duration="76000" />
+      <workItem from="1738988581883" duration="7603000" />
+      <workItem from="1738998470177" duration="570000" />
+      <workItem from="1738999061592" duration="10148000" />
+      <workItem from="1739074059412" duration="4829000" />
+      <workItem from="1739111238361" duration="839000" />
+      <workItem from="1739160655553" duration="1726000" />
+      <workItem from="1739280503888" duration="7912000" />
+      <workItem from="1739290495693" duration="482000" />
+      <workItem from="1739292465053" duration="3204000" />
+      <workItem from="1739367871849" duration="5224000" />
+      <workItem from="1739455274309" duration="14884000" />
+      <workItem from="1739539442208" duration="245000" />
+      <workItem from="1739539693536" duration="13219000" />
+      <workItem from="1739584849883" duration="26451000" />
+      <workItem from="1739628473928" duration="1360000" />
+      <workItem from="1739635345624" duration="7084000" />
+      <workItem from="1739670491679" duration="35078000" />
+      <workItem from="1739809470176" duration="9048000" />
+      <workItem from="1739880584606" duration="8104000" />
+      <workItem from="1739920999530" duration="1738000" />
+      <workItem from="1739979785476" duration="7493000" />
+      <workItem from="1740091339177" duration="2741000" />
+      <workItem from="1740145659841" duration="14161000" />
+      <workItem from="1740192857049" duration="10000" />
+      <workItem from="1740193690674" duration="8266000" />
+      <workItem from="1740222953263" duration="9625000" />
+      <workItem from="1740294153724" duration="1510000" />
+      <workItem from="1740300453236" duration="19645000" />
+      <workItem from="1740334603379" duration="31000" />
+      <workItem from="1740404016176" duration="3966000" />
+      <workItem from="1740409330742" duration="11751000" />
+      <workItem from="1740449399675" duration="335000" />
+      <workItem from="1740553233974" duration="25000" />
+      <workItem from="1740579770994" duration="2578000" />
+      <workItem from="1740999826023" duration="3973000" />
+      <workItem from="1741051029884" duration="57000" />
+      <workItem from="1741426948715" duration="1762000" />
+      <workItem from="1741429758488" duration="3557000" />
+      <workItem from="1741442894443" duration="1557000" />
+      <workItem from="1741445456439" duration="212000" />
+      <workItem from="1741446162351" duration="3686000" />
+      <workItem from="1741456912716" duration="3278000" />
+      <workItem from="1741471910849" duration="10699000" />
+      <workItem from="1741483041847" duration="12747000" />
+      <workItem from="1741514010168" duration="1160000" />
+      <workItem from="1741554861727" duration="5025000" />
+      <workItem from="1741603659620" duration="4618000" />
+      <workItem from="1741615711197" duration="4415000" />
+      <workItem from="1741687321853" duration="6328000" />
+      <workItem from="1741726284920" duration="1134000" />
+      <workItem from="1741732264809" duration="3714000" />
+      <workItem from="1741780750593" duration="1380000" />
+      <workItem from="1741789095974" duration="4023000" />
+      <workItem from="1741813838092" duration="26000" />
+      <workItem from="1741813908945" duration="6335000" />
+      <workItem from="1741828471272" duration="233000" />
+      <workItem from="1741861464393" duration="4530000" />
+      <workItem from="1741900428552" duration="3768000" />
+      <workItem from="1741947696038" duration="4926000" />
+      <workItem from="1741961931553" duration="2935000" />
+      <workItem from="1741988218533" duration="14842000" />
+      <workItem from="1742083003473" duration="4039000" />
+      <workItem from="1742093319075" duration="28026000" />
+      <workItem from="1742165494869" duration="759000" />
+      <workItem from="1742246423763" duration="4364000" />
+      <workItem from="1742298392861" duration="2075000" />
+      <workItem from="1742343694645" duration="1389000" />
+      <workItem from="1742378838454" duration="7049000" />
+      <workItem from="1742418106334" duration="6947000" />
+      <workItem from="1742434125050" duration="3943000" />
+      <workItem from="1742466095277" duration="6231000" />
+      <workItem from="1742478654079" duration="821000" />
+      <workItem from="1742505535393" duration="6079000" />
+      <workItem from="1742518800359" duration="13000" />
+      <workItem from="1742591197426" duration="2570000" />
+      <workItem from="1742656215144" duration="670000" />
+      <workItem from="1742710758404" duration="7479000" />
+      <workItem from="1742936843693" duration="83000" />
+      <workItem from="1743023058786" duration="4031000" />
+      <workItem from="1743033681394" duration="1312000" />
+      <workItem from="1743071258565" duration="4630000" />
+      <workItem from="1743109894217" duration="103000" />
+      <workItem from="1743171791573" duration="12328000" />
+      <workItem from="1743218823658" duration="6318000" />
+      <workItem from="1743257529406" duration="13000" />
+      <workItem from="1743257656892" duration="934000" />
+      <workItem from="1743260387491" duration="1153000" />
+      <workItem from="1743315802602" duration="3549000" />
+      <workItem from="1743321724597" duration="4160000" />
+      <workItem from="1743331602415" duration="729000" />
+      <workItem from="1743342097904" duration="212000" />
+      <workItem from="1743342516968" duration="6875000" />
+      <workItem from="1743429660512" duration="3183000" />
+      <workItem from="1743461857073" duration="7639000" />
+      <workItem from="1743492442244" duration="2535000" />
+      <workItem from="1743504404202" duration="12256000" />
+      <workItem from="1743564753513" duration="212000" />
+      <workItem from="1743569767000" duration="2729000" />
+      <workItem from="1743583152999" duration="2343000" />
+      <workItem from="1743586839976" duration="15300000" />
+      <workItem from="1743645810378" duration="1400000" />
+      <workItem from="1743688989443" duration="1526000" />
+      <workItem from="1744293074214" duration="1294000" />
+      <workItem from="1744452904798" duration="4302000" />
+      <workItem from="1744462170901" duration="1111000" />
+      <workItem from="1744545002547" duration="1156000" />
+      <workItem from="1744596221790" duration="273000" />
+      <workItem from="1745080560503" duration="4036000" />
+      <workItem from="1745116656755" duration="4559000" />
+      <workItem from="1745159626309" duration="1548000" />
+      <workItem from="1745200556171" duration="52000" />
+      <workItem from="1745288105995" duration="6000" />
+      <workItem from="1745322922254" duration="4752000" />
+      <workItem from="1745374192418" duration="77000" />
+      <workItem from="1745495655596" duration="719000" />
+      <workItem from="1745499143159" duration="51000" />
+      <workItem from="1745568536446" duration="1030000" />
+      <workItem from="1745640477199" duration="1718000" />
+      <workItem from="1745646948154" duration="746000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
